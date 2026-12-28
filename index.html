@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oman eVisa - Active Status</title>
+<style>
+  * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background: #eef1f6;
+    color: #111827;
+    overflow-x: hidden;
+  }
+
+  .qr-header {
+    background: #ffffff;
+    border-bottom: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .qr-brand-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .rop-crest {
+    width: 44px;
+    height: 46px;
+    flex-shrink: 0;
+  }
+  .brand-ar {
+    font-family: "Traditional Arabic", "Amiri", "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #111827;
+  }
+  .brand-en {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    color: #1f2937;
+  }
+  .evisa-badge {
+    text-align: right;
+    line-height: 1.15;
+  }
+  .evisa-badge strong {
+    font-size: 13px;
+    color: #1b365d;
+    display: block;
+  }
+  .evisa-badge span {
+    font-size: 9px;
+    color: #be185d;
+    font-weight: 700;
+  }
+  .menu-btn {
+    width: 38px;
+    height: 36px;
+    background: #3b5998;
+    color: #ffffff;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 2px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .lang-bar {
+    background: #3b5998;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+  }
+  .lang-tab {
+    background: #e2e8f0;
+    color: #334155;
+    padding: 8px 18px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .card-wrap {
+    padding: 18px 12px 24px;
+  }
+  .visa-card {
+    max-width: 440px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    padding: 24px 18px 26px;
+    text-align: center;
+  }
+  .check-circle {
+    width: 74px;
+    height: 74px;
+    margin: 0 auto 14px;
+    border-radius: 999px;
+    background: #22c55e;
+    border: 3px solid #15803d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .status-title {
+    font-size: 18px;
+    font-weight: 800;
+    color: #111827;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 14px;
+  }
+  .field {
+    margin: 11px 0;
+  }
+  .lbl {
+    font-size: 12px;
+    color: #374151;
+    margin-bottom: 3px;
+  }
+  .val {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #111827;
+  }
+
+  .footer-wrap {
+    width: 100%;
+    margin-top: 12px;
+  }
+  .footer-pattern-box {
+    width: 100%;
+    height: 24px;
+    background: #5f78c6;
+    border-top: 1.5px solid #e2e8f0;
+    border-bottom: 1.5px solid #e2e8f0;
+    overflow: hidden;
+  }
+  .footer-pattern-svg {
+    width: 100%;
+    height: 24px;
+    display: block;
+  }
+  .footer-bar {
+    width: 100%;
+    background: #2c4b82;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="qr-header">
+  <div class="qr-brand-left">
+    <svg class="rop-crest" viewBox="0 0 100 105" xmlns="http://www.w3.org/2000/svg">
+      <path d="M38 18 L42 10 L50 14 L58 10 L62 18 Z" fill="#c81e1e" stroke="#7f1d1d" stroke-width="1.5"/>
+      <rect x="37" y="18" width="26" height="4" rx="1" fill="#d97706"/>
+      <circle cx="50" cy="50" r="20" fill="#f8fafc" stroke="#6b7280" stroke-width="2"/>
+      <path d="M18 76 Q50 92 82 76 L78 86 Q50 100 22 86 Z" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2"/>
+    </svg>
+    <div>
+      <div class="brand-ar">شُرْطَة عُمَان السُّلْطَانِيَّة</div>
+      <div class="brand-en">ROYAL OMAN POLICE</div>
+    </div>
+    <div class="evisa-badge">
+      <strong>Oman eVisa</strong>
+      <span>التأشيرة الإلكترونية</span>
+    </div>
+  </div>
+  <button type="button" class="menu-btn" aria-label="Menu">&#9776;</button>
+</div>
+
+<div class="lang-bar">
+  <div class="lang-tab">العربية</div>
+</div>
+
+<div class="card-wrap">
+  <div class="visa-card">
+    <div class="check-circle">
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none">
+        <path d="M5 13L10 18L19 7" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div id="statusText" class="status-title">Visa is Active</div>
+
+    <div class="field">
+      <div class="lbl">Visa Number</div>
+      <div id="visaNo" class="val">66247098</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Given Name</div>
+      <div id="givenName" class="val">TARIKU ASHEBIR</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Family Name</div>
+      <div id="familyName" class="val">YIMAM</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Gender</div>
+      <div id="gender" class="val">Male</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Nationality</div>
+      <div id="nationality" class="val">ETHIOPIA</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Travel Document Number</div>
+      <div id="docNo" class="val">E00865960</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Travel Document Expiry Date</div>
+      <div id="expiryDate" class="val">09-08-2036</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Occupation</div>
+      <div id="occupation" class="val">Company work</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer-wrap">
+  <div class="footer-pattern-box">
+    <svg class="footer-pattern-svg" viewBox="0 0 1200 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="omaniTrim" width="40" height="24" patternUnits="userSpaceOnUse">
+          <rect width="40" height="24" fill="#637cc7"/>
+          <polygon points="20,3 28,12 20,21 12,12" fill="#e0e7ff"/>
+          <polygon points="20,6.5 24.5,12 20,17.5 15.5,12" fill="#637cc7"/>
+        </pattern>
+      </defs>
+      <rect width="1200" height="24" fill="url(#omaniTrim)"/>
+    </svg>
+  </div>
+  <div class="footer-bar">
+    <button type="button" class="menu-btn" aria-label="Footer Menu">&#9776;</button>
+  </div>
+</div>
+
+<script>
+  const visaRecords = {
+    "66247098": {
+      status: "Visa is Active",
+      visaNo: "66247098",
+      givenName: "TARIKU ASHEBIR",
+      familyName: "YIMAM",
+      gender: "Male",
+      nationality: "ETHIOPIA",
+      docNo: "E00865960",
+      expiryDate: "09-08-2036",
+      occupation: "Company work"
+    }
+  };
+
+  const params = new URLSearchParams(window.location.search);
+  const queryVisa = (params.get("visa") || params.get("qr") || "").trim();
+  const rec = visaRecords[queryVisa] || visaRecords["66247098"];
+
+  document.getElementById("statusText").textContent = rec.status;
+  document.getElementById("visaNo").textContent = rec.visaNo;
+  document.getElementById("givenName").textContent = rec.givenName;
+  document.getElementById("familyName").textContent = rec.familyName;
+  document.getElementById("gender").textContent = rec.gender;
+  document.getElementById("nationality").textContent = rec.nationality;
+  document.getElementById("docNo").textContent = rec.docNo;
+  document.getElementById("expiryDate").textContent = rec.expiryDate;
+  document.getElementById("occupation").textContent = rec.occupation;
+</script>
+</body>
+</html>
