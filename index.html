@@ -16,31 +16,31 @@
     overflow-x: hidden;
   }
 
-  /* Top Banner matching 1st image */
+  /* Top Banner */
   .top-banner {
     width: 100%;
     background: linear-gradient(90deg, #ffffff 0%, #f1f5f9 55%, #dbe4f0 100%);
     border-bottom: 1px solid #cbd5e1;
-    padding: 8px 12px;
+    padding: 8px 10px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
+    gap: 6px;
   }
   .brand-left {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 7px;
     min-width: 0;
   }
   .rop-crest {
-    width: 40px;
-    height: 42px;
+    width: 36px;
+    height: 38px;
     flex-shrink: 0;
   }
   .brand-ar {
     font-family: "Traditional Arabic", "Amiri", "Times New Roman", serif;
-    font-size: 16px;
+    font-size: 14.5px;
     font-weight: 700;
     line-height: 1.05;
     color: #111827;
@@ -48,16 +48,16 @@
   }
   .brand-en {
     font-family: "Times New Roman", Georgia, serif;
-    font-size: 8.5px;
+    font-size: 7.5px;
     font-weight: 700;
-    letter-spacing: 1.3px;
+    letter-spacing: 1px;
     color: #1f2937;
     white-space: nowrap;
   }
   .brand-right {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
     flex-shrink: 0;
   }
   .evisa-text {
@@ -65,24 +65,26 @@
     line-height: 1.1;
   }
   .evisa-text strong {
-    font-size: 12px;
+    font-size: 10.5px;
     color: #1b365d;
     display: block;
+    white-space: nowrap;
   }
   .evisa-text span {
-    font-size: 7.5px;
+    font-size: 7px;
     color: #be185d;
     font-weight: 700;
+    white-space: nowrap;
   }
   .e-circle {
-    width: 34px;
-    height: 34px;
+    width: 28px;
+    height: 28px;
     border-radius: 999px;
     background: radial-gradient(circle at 30% 30%, #f472b6, #be185d 70%, #831843);
     color: #ffffff;
     font-family: "Times New Roman", Georgia, serif;
     font-style: italic;
-    font-size: 22px;
+    font-size: 18px;
     font-weight: 700;
     display: flex;
     align-items: center;
@@ -90,35 +92,35 @@
     flex-shrink: 0;
   }
 
-  /* Nav Bar matching 1st image */
+  /* Nav Bar */
   .nav-bar {
     width: 100%;
     background: #3b5998;
     color: #ffffff;
-    padding: 6px 10px;
+    padding: 6px 8px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
-    font-size: 9px;
+    gap: 6px;
+    font-size: 8.5px;
     overflow-x: auto;
     white-space: nowrap;
   }
   .nav-links {
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 4px;
   }
   .home-icon {
-    width: 11px;
-    height: 11px;
+    width: 10px;
+    height: 10px;
     fill: #ffffff;
     flex-shrink: 0;
   }
   .nav-right {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     flex-shrink: 0;
     font-weight: 700;
   }
@@ -126,7 +128,7 @@
   /* Page Card Area */
   .card-wrap {
     width: 100%;
-    padding: 10px 8px 18px;
+    padding: 10px 8px 16px;
   }
   .visa-card {
     width: 100%;
@@ -170,29 +172,51 @@
     color: #111827;
   }
 
-  /* Footer matching 1st image */
+  /* Footer Frame matching reference */
   .footer-wrap {
     width: 100%;
-    margin-top: 8px;
+    margin-top: 6px;
   }
   .footer-pattern-box {
     width: 100%;
-    height: 18px;
-    background: #5f78c6;
-    border-top: 1px solid #e2e8f0;
-    border-bottom: 1px solid #e2e8f0;
+    height: 34px;
+    background: #556ec2;
+    border-top: 1px solid #cfd8f5;
+    border-bottom: 1px solid #cfd8f5;
     overflow: hidden;
   }
   .footer-pattern-svg {
     width: 100%;
-    height: 18px;
+    height: 34px;
     display: block;
   }
   .footer-bar {
     width: 100%;
-    background: #2c4b82;
+    background: #4f67b8;
     color: #ffffff;
-    padding: 8px 10px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .footer-menu-btn {
+    width: 34px;
+    height: 28px;
+    background: #4f67b8;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 3px;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .footer-links {
     font-size: 9px;
     display: flex;
     flex-wrap: wrap;
@@ -220,7 +244,7 @@
   <div class="brand-right">
     <div class="evisa-text">
       <strong>Oman eVisa</strong>
-      <span>التأشيرة الإلكترونية العمانية</span>
+      <span>التأشيرة الإلكترونية</span>
     </div>
     <div class="e-circle">e</div>
   </div>
@@ -291,27 +315,35 @@
 
 <div class="footer-wrap">
   <div class="footer-pattern-box">
-    <svg class="footer-pattern-svg" viewBox="0 0 1200 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <svg class="footer-pattern-svg" viewBox="0 0 1200 34" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <pattern id="omaniTrim" width="36" height="18" patternUnits="userSpaceOnUse">
-          <rect width="36" height="18" fill="#637cc7"/>
-          <polygon points="18,2 25,9 18,16 11,9" fill="#e0e7ff"/>
-          <polygon points="18,5 22,9 18,13 14,9" fill="#637cc7"/>
+        <pattern id="omaniBroaderTrim" width="56" height="34" patternUnits="userSpaceOnUse">
+          <rect width="56" height="34" fill="#556ec2"/>
+          <rect x="0" y="0" width="56" height="4" fill="#dce5ff"/>
+          <rect x="0" y="30" width="56" height="4" fill="#dce5ff"/>
+          <path d="M28 5 L42 17 L28 29 L14 17 Z" fill="#e8eeff"/>
+          <path d="M28 9 L37 17 L28 25 L19 17 Z" fill="#556ec2"/>
+          <circle cx="28" cy="17" r="4" fill="#ffffff"/>
+          <circle cx="6" cy="17" r="3" fill="#c7d4ff"/>
+          <circle cx="50" cy="17" r="3" fill="#c7d4ff"/>
         </pattern>
       </defs>
-      <rect width="1200" height="18" fill="url(#omaniTrim)"/>
+      <rect width="1200" height="34" fill="url(#omaniBroaderTrim)"/>
     </svg>
   </div>
   <div class="footer-bar">
-    <span>Copyright</span>
-    <span>|</span>
-    <span>Privacy Policy</span>
-    <span>|</span>
-    <span>Disclaimer</span>
-    <span>|</span>
-    <span>Sitemap</span>
-    <span>|</span>
-    <span>Terms and Conditions</span>
+    <button type="button" class="footer-menu-btn" aria-label="Menu">&#9776;</button>
+    <div class="footer-links">
+      <span>Copyright</span>
+      <span>|</span>
+      <span>Privacy Policy</span>
+      <span>|</span>
+      <span>Disclaimer</span>
+      <span>|</span>
+      <span>Sitemap</span>
+      <span>|</span>
+      <span>Terms and Conditions</span>
+    </div>
   </div>
 </div>
 
