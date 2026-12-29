@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oman eVisa - Active Status</title>
+<title>Oman eVisa - Visa is Active</title>
 <style>
   * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
   html, body {
@@ -16,154 +16,195 @@
     overflow-x: hidden;
   }
 
-  .qr-header {
-    background: #ffffff;
+  /* Top Banner matching 1st image */
+  .top-banner {
+    width: 100%;
+    background: linear-gradient(90deg, #ffffff 0%, #f1f5f9 55%, #dbe4f0 100%);
     border-bottom: 1px solid #cbd5e1;
-    padding: 10px 12px;
+    padding: 8px 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 8px;
   }
-  .qr-brand-left {
+  .brand-left {
     display: flex;
     align-items: center;
     gap: 8px;
+    min-width: 0;
   }
   .rop-crest {
-    width: 44px;
-    height: 46px;
+    width: 40px;
+    height: 42px;
     flex-shrink: 0;
   }
   .brand-ar {
     font-family: "Traditional Arabic", "Amiri", "Times New Roman", serif;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
-    line-height: 1.1;
+    line-height: 1.05;
     color: #111827;
+    white-space: nowrap;
   }
   .brand-en {
     font-family: "Times New Roman", Georgia, serif;
-    font-size: 9.5px;
+    font-size: 8.5px;
     font-weight: 700;
-    letter-spacing: 1.4px;
+    letter-spacing: 1.3px;
     color: #1f2937;
+    white-space: nowrap;
   }
-  .evisa-badge {
+  .brand-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .evisa-text {
     text-align: right;
-    line-height: 1.15;
+    line-height: 1.1;
   }
-  .evisa-badge strong {
-    font-size: 13px;
+  .evisa-text strong {
+    font-size: 12px;
     color: #1b365d;
     display: block;
   }
-  .evisa-badge span {
-    font-size: 9px;
+  .evisa-text span {
+    font-size: 7.5px;
     color: #be185d;
     font-weight: 700;
   }
-  .menu-btn {
-    width: 38px;
-    height: 36px;
-    background: #3b5998;
+  .e-circle {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: radial-gradient(circle at 30% 30%, #f472b6, #be185d 70%, #831843);
     color: #ffffff;
-    border: none;
-    font-size: 18px;
+    font-family: "Times New Roman", Georgia, serif;
+    font-style: italic;
+    font-size: 22px;
     font-weight: 700;
-    border-radius: 2px;
-    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     flex-shrink: 0;
   }
 
-  .lang-bar {
+  /* Nav Bar matching 1st image */
+  .nav-bar {
+    width: 100%;
     background: #3b5998;
-    padding: 0 12px;
+    color: #ffffff;
+    padding: 6px 10px;
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 9px;
+    overflow-x: auto;
+    white-space: nowrap;
   }
-  .lang-tab {
-    background: #e2e8f0;
-    color: #334155;
-    padding: 8px 18px;
-    font-size: 13px;
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .home-icon {
+    width: 11px;
+    height: 11px;
+    fill: #ffffff;
+    flex-shrink: 0;
+  }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
     font-weight: 700;
   }
 
+  /* Page Card Area */
   .card-wrap {
-    padding: 18px 12px 24px;
+    width: 100%;
+    padding: 10px 8px 18px;
   }
   .visa-card {
-    max-width: 440px;
+    width: 100%;
+    max-width: 960px;
     margin: 0 auto;
     background: #ffffff;
-    border: 1px solid #cbd5e1;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
-    padding: 24px 18px 26px;
+    border: 1px solid #d1d5db;
+    padding: 22px 14px 26px;
     text-align: center;
   }
   .check-circle {
-    width: 74px;
-    height: 74px;
-    margin: 0 auto 14px;
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 10px;
     border-radius: 999px;
-    background: #22c55e;
-    border: 3px solid #15803d;
+    background: #34d399;
+    border: 2.5px solid #059669;
     display: flex;
     align-items: center;
     justify-content: center;
   }
   .status-title {
-    font-size: 18px;
-    font-weight: 800;
+    font-size: 13.5px;
+    font-weight: 700;
     color: #111827;
-    padding-bottom: 14px;
-    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
     margin-bottom: 14px;
   }
   .field {
-    margin: 11px 0;
+    margin: 9px 0;
   }
   .lbl {
-    font-size: 12px;
-    color: #374151;
-    margin-bottom: 3px;
+    font-size: 9.5px;
+    color: #4b5563;
+    margin-bottom: 2px;
   }
   .val {
-    font-size: 13.5px;
-    font-weight: 800;
+    font-size: 11px;
+    font-weight: 700;
     color: #111827;
   }
 
+  /* Footer matching 1st image */
   .footer-wrap {
     width: 100%;
-    margin-top: 12px;
+    margin-top: 8px;
   }
   .footer-pattern-box {
     width: 100%;
-    height: 24px;
+    height: 18px;
     background: #5f78c6;
-    border-top: 1.5px solid #e2e8f0;
-    border-bottom: 1.5px solid #e2e8f0;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
     overflow: hidden;
   }
   .footer-pattern-svg {
     width: 100%;
-    height: 24px;
+    height: 18px;
     display: block;
   }
   .footer-bar {
     width: 100%;
     background: #2c4b82;
-    padding: 10px 12px;
+    color: #ffffff;
+    padding: 8px 10px;
+    font-size: 9px;
     display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
     align-items: center;
   }
 </style>
 </head>
 <body>
 
-<div class="qr-header">
-  <div class="qr-brand-left">
+<div class="top-banner">
+  <div class="brand-left">
     <svg class="rop-crest" viewBox="0 0 100 105" xmlns="http://www.w3.org/2000/svg">
       <path d="M38 18 L42 10 L50 14 L58 10 L62 18 Z" fill="#c81e1e" stroke="#7f1d1d" stroke-width="1.5"/>
       <rect x="37" y="18" width="26" height="4" rx="1" fill="#d97706"/>
@@ -174,23 +215,41 @@
       <div class="brand-ar">شُرْطَة عُمَان السُّلْطَانِيَّة</div>
       <div class="brand-en">ROYAL OMAN POLICE</div>
     </div>
-    <div class="evisa-badge">
-      <strong>Oman eVisa</strong>
-      <span>التأشيرة الإلكترونية</span>
-    </div>
   </div>
-  <button type="button" class="menu-btn" aria-label="Menu">&#9776;</button>
+
+  <div class="brand-right">
+    <div class="evisa-text">
+      <strong>Oman eVisa</strong>
+      <span>التأشيرة الإلكترونية العمانية</span>
+    </div>
+    <div class="e-circle">e</div>
+  </div>
 </div>
 
-<div class="lang-bar">
-  <div class="lang-tab">العربية</div>
+<div class="nav-bar">
+  <div class="nav-links">
+    <svg class="home-icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    <span>Know your Visa Type</span>
+    <span>|</span>
+    <span>Track Your Application</span>
+    <span>|</span>
+    <span>Share Your Experience</span>
+    <span>|</span>
+    <span>Contact Us</span>
+    <span>|</span>
+    <span>Frequently Asked Questions</span>
+  </div>
+  <div class="nav-right">
+    <span>Login</span>
+    <span>العربية</span>
+  </div>
 </div>
 
 <div class="card-wrap">
   <div class="visa-card">
     <div class="check-circle">
-      <svg width="38" height="38" viewBox="0 0 24 24" fill="none">
-        <path d="M5 13L10 18L19 7" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+        <path d="M5 13L10 18L19 7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </div>
     <div id="statusText" class="status-title">Visa is Active</div>
@@ -232,19 +291,27 @@
 
 <div class="footer-wrap">
   <div class="footer-pattern-box">
-    <svg class="footer-pattern-svg" viewBox="0 0 1200 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <svg class="footer-pattern-svg" viewBox="0 0 1200 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <pattern id="omaniTrim" width="40" height="24" patternUnits="userSpaceOnUse">
-          <rect width="40" height="24" fill="#637cc7"/>
-          <polygon points="20,3 28,12 20,21 12,12" fill="#e0e7ff"/>
-          <polygon points="20,6.5 24.5,12 20,17.5 15.5,12" fill="#637cc7"/>
+        <pattern id="omaniTrim" width="36" height="18" patternUnits="userSpaceOnUse">
+          <rect width="36" height="18" fill="#637cc7"/>
+          <polygon points="18,2 25,9 18,16 11,9" fill="#e0e7ff"/>
+          <polygon points="18,5 22,9 18,13 14,9" fill="#637cc7"/>
         </pattern>
       </defs>
-      <rect width="1200" height="24" fill="url(#omaniTrim)"/>
+      <rect width="1200" height="18" fill="url(#omaniTrim)"/>
     </svg>
   </div>
   <div class="footer-bar">
-    <button type="button" class="menu-btn" aria-label="Footer Menu">&#9776;</button>
+    <span>Copyright</span>
+    <span>|</span>
+    <span>Privacy Policy</span>
+    <span>|</span>
+    <span>Disclaimer</span>
+    <span>|</span>
+    <span>Sitemap</span>
+    <span>|</span>
+    <span>Terms and Conditions</span>
   </div>
 </div>
 
