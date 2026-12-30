@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oman eVisa - Visa is Active</title>
 <style>
-  * { box-sizing: border-box; font-family: "Trebuchet MS", Arial, Helvetica, sans-serif; }
+  * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
   html, body {
     margin: 0;
     padding: 0;
@@ -21,21 +21,21 @@
     width: 100%;
     background: #ffffff;
     border-bottom: 1px solid #cbd5e1;
-    padding: 7px 10px;
+    padding: 6px 8px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 6px;
+    gap: 4px;
   }
   .brand-left {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 5px;
     min-width: 0;
   }
   .rop-crest {
-    width: 38px;
-    height: 40px;
+    width: 30px;
+    height: 32px;
     flex-shrink: 0;
   }
   .brand-text-wrap {
@@ -46,17 +46,17 @@
   }
   .brand-ar {
     font-family: "Traditional Arabic", "Amiri", "Scheherazade New", "Times New Roman", serif;
-    font-size: 16px;
+    font-size: 13px;
     font-weight: 700;
-    line-height: 1.02;
+    line-height: 1;
     color: #111827;
     white-space: nowrap;
   }
   .brand-en {
     font-family: "Times New Roman", Georgia, serif;
-    font-size: 7.4px;
+    font-size: 6.4px;
     font-weight: 700;
-    letter-spacing: 1.45px;
+    letter-spacing: 0.9px;
     color: #1f2937;
     margin-top: 2px;
     white-space: nowrap;
@@ -64,43 +64,43 @@
   .brand-right {
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 4px;
     flex-shrink: 0;
   }
   .evisa-text {
     text-align: right;
-    line-height: 1.08;
+    line-height: 1.05;
   }
   .evisa-text strong {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 11.5px;
+    font-size: 9.5px;
     font-weight: 800;
-    letter-spacing: -0.3px;
-    color: #162f5a;
+    letter-spacing: -0.2px;
+    color: #1f2937;
     display: block;
     white-space: nowrap;
   }
   .evisa-text span {
     font-family: "Traditional Arabic", "Amiri", Arial, sans-serif;
-    font-size: 6.5px;
-    color: #4b5563;
+    font-size: 5.8px;
+    color: #374151;
     font-weight: 700;
     white-space: nowrap;
   }
   .evisa-mark-svg {
-    width: 50px;
-    height: 30px;
+    width: 58px;
+    height: 32px;
     flex-shrink: 0;
     display: block;
   }
   .header-menu-btn {
-    width: 34px;
-    height: 32px;
+    width: 30px;
+    height: 28px;
     background: #4f67b8;
     border: none;
     border-radius: 2px;
     color: #ffffff;
-    font-size: 17px;
+    font-size: 15px;
     line-height: 1;
     display: inline-flex;
     align-items: center;
@@ -120,9 +120,9 @@
   .lang-tab {
     background: #e5e7eb;
     color: #2f5597;
-    padding: 7px 18px;
+    padding: 6px 16px;
     font-family: "Traditional Arabic", "Amiri", Arial, sans-serif;
-    font-size: 13.5px;
+    font-size: 12.5px;
     font-weight: 700;
     cursor: pointer;
     border: none;
@@ -167,7 +167,7 @@
   /* Spacer matching reference */
   .top-spacer {
     width: 100%;
-    height: 36px;
+    height: 28px;
     background: #ffffff;
     border-bottom: 1px solid #e5e7eb;
   }
@@ -321,21 +321,30 @@
 
   <div class="brand-right">
     <div class="evisa-text">
-      <strong>Oman eVisa</strong>
-      <span>التأشيرة الإلكترونية العمانية</span>
+      <strong>Oman e Visa</strong>
+      <span>التأشيرة الإلكترونية العُمانية</span>
     </div>
-    <svg class="evisa-mark-svg" viewBox="0 0 84 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <svg class="evisa-mark-svg" viewBox="0 0 112 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <defs>
-        <radialGradient id="evisaPinkGrad" cx="35%" cy="30%" r="70%">
+        <linearGradient id="eRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stop-color="#f472b6"/>
-          <stop offset="65%" stop-color="#c026d3"/>
-          <stop offset="100%" stop-color="#86198f"/>
-        </radialGradient>
+          <stop offset="55%" stop-color="#db2777"/>
+          <stop offset="100%" stop-color="#7e22ce"/>
+        </linearGradient>
+        <linearGradient id="swooshGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#c026d3"/>
+          <stop offset="100%" stop-color="#6b21a8"/>
+        </linearGradient>
       </defs>
-      <circle cx="23" cy="25" r="17" fill="url(#evisaPinkGrad)"/>
-      <text x="23" y="33" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="25">e</text>
-      <path d="M36 33 Q55 24 78 27" fill="none" stroke="#c026d3" stroke-width="2.1" stroke-linecap="round"/>
-      <text x="58" y="38" text-anchor="middle" fill="#9ca3af" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="14">sa</text>
+      <!-- Soft gray shadow crescent matching reference -->
+      <path d="M44 14 A20 20 0 1 0 49 44" fill="none" stroke="#cbd5e1" stroke-width="4.2" stroke-linecap="round"/>
+      <!-- Open magenta-purple 'e' loop -->
+      <path d="M53 31 C53 16, 42 9, 29 10 C15 11, 9 22, 11 35 C13 47, 26 52, 42 47" fill="none" stroke="url(#eRingGrad)" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M13 30 L50 28" fill="none" stroke="url(#eRingGrad)" stroke-width="5.5" stroke-linecap="round"/>
+      <!-- Sweeping swoosh -->
+      <path d="M43 44 C64 36, 86 24, 108 12" fill="none" stroke="url(#swooshGrad)" stroke-width="4.4" stroke-linecap="round"/>
+      <!-- 'visa' mark tucked under swoosh -->
+      <text x="54" y="47" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-weight="700" font-size="14.5" letter-spacing="-0.4">visa</text>
     </svg>
     <button type="button" id="topMenuBtn" class="header-menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
   </div>
