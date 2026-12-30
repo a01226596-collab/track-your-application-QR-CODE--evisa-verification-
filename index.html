@@ -19,7 +19,7 @@
   /* Top Banner */
   .top-banner {
     width: 100%;
-    background: linear-gradient(90deg, #ffffff 0%, #f1f5f9 55%, #dbe4f0 100%);
+    background: #ffffff;
     border-bottom: 1px solid #cbd5e1;
     padding: 8px 10px;
     display: flex;
@@ -38,8 +38,14 @@
     height: 38px;
     flex-shrink: 0;
   }
+  .brand-text-wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+  }
   .brand-ar {
-    font-family: "Traditional Arabic", "Amiri", "Times New Roman", serif;
+    font-family: "Traditional Arabic", "Amiri", "Scheherazade New", "Times New Roman", serif;
     font-size: 14.5px;
     font-weight: 700;
     line-height: 1.05;
@@ -48,16 +54,17 @@
   }
   .brand-en {
     font-family: "Times New Roman", Georgia, serif;
-    font-size: 7.5px;
+    font-size: 7.4px;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 1.1px;
     color: #1f2937;
+    margin-top: 2px;
     white-space: nowrap;
   }
   .brand-right {
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 6px;
     flex-shrink: 0;
   }
   .evisa-text {
@@ -65,70 +72,106 @@
     line-height: 1.1;
   }
   .evisa-text strong {
-    font-size: 10.5px;
+    font-size: 10px;
     color: #1b365d;
     display: block;
     white-space: nowrap;
   }
   .evisa-text span {
-    font-size: 7px;
+    font-size: 6.8px;
     color: #be185d;
     font-weight: 700;
     white-space: nowrap;
   }
   .e-circle {
-    width: 28px;
-    height: 28px;
+    width: 26px;
+    height: 26px;
     border-radius: 999px;
     background: radial-gradient(circle at 30% 30%, #f472b6, #be185d 70%, #831843);
     color: #ffffff;
     font-family: "Times New Roman", Georgia, serif;
     font-style: italic;
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 700;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
   }
-
-  /* Nav Bar */
-  .nav-bar {
-    width: 100%;
-    background: #3b5998;
+  .header-menu-btn {
+    width: 34px;
+    height: 32px;
+    background: #4f67b8;
+    border: none;
+    border-radius: 2px;
     color: #ffffff;
-    padding: 6px 8px;
-    display: flex;
+    font-size: 17px;
+    line-height: 1;
+    display: inline-flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 6px;
-    font-size: 8.5px;
-    overflow-x: auto;
-    white-space: nowrap;
-  }
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-  }
-  .home-icon {
-    width: 10px;
-    height: 10px;
-    fill: #ffffff;
+    justify-content: center;
+    cursor: pointer;
     flex-shrink: 0;
   }
-  .nav-right {
+
+  /* Arabic Tab Bar */
+  .lang-bar {
+    width: 100%;
+    background: #4f67b8;
+    padding: 0 10px;
     display: flex;
     align-items: center;
-    gap: 6px;
-    flex-shrink: 0;
+  }
+  .lang-tab {
+    background: #e5e7eb;
+    color: #374151;
+    padding: 7px 16px;
+    font-size: 12px;
     font-weight: 700;
+    cursor: pointer;
+    border: none;
+  }
+
+  /* Top Hamburger Drawer Menu */
+  .top-drawer {
+    display: none;
+    width: 100%;
+    background: #4f67b8;
+    color: #ffffff;
+    padding: 14px 18px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+  }
+  .top-drawer.open {
+    display: block;
+  }
+  .drawer-home {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #ffffff;
+    text-decoration: none;
+  }
+  .drawer-item {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 9px 0;
+  }
+  .drawer-sub {
+    display: block;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 7px 0 7px 26px;
   }
 
   /* Page Card Area */
   .card-wrap {
     width: 100%;
-    padding: 10px 8px 16px;
+    padding: 16px 10px 18px;
   }
   .visa-card {
     width: 100%;
@@ -136,7 +179,7 @@
     margin: 0 auto;
     background: #ffffff;
     border: 1px solid #d1d5db;
-    padding: 22px 14px 26px;
+    padding: 26px 14px 30px;
     text-align: center;
   }
   .check-circle {
@@ -159,7 +202,7 @@
     margin-bottom: 14px;
   }
   .field {
-    margin: 9px 0;
+    margin: 10px 0;
   }
   .lbl {
     font-size: 9.5px;
@@ -172,7 +215,30 @@
     color: #111827;
   }
 
-  /* Footer Frame matching reference */
+  /* Footer Drawer */
+  .footer-drawer {
+    display: none;
+    width: 100%;
+    background: #f8fafc;
+    border-top: 1px solid #cbd5e1;
+    padding: 8px 16px;
+  }
+  .footer-drawer.open {
+    display: block;
+  }
+  .footer-drawer a {
+    display: block;
+    padding: 8px 0;
+    color: #1f2937;
+    text-decoration: none;
+    font-size: 13px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .footer-drawer a:last-child {
+    border-bottom: none;
+  }
+
+  /* Footer Frame */
   .footer-wrap {
     width: 100%;
     margin-top: 6px;
@@ -229,13 +295,21 @@
 
 <div class="top-banner">
   <div class="brand-left">
-    <svg class="rop-crest" viewBox="0 0 100 105" xmlns="http://www.w3.org/2000/svg">
-      <path d="M38 18 L42 10 L50 14 L58 10 L62 18 Z" fill="#c81e1e" stroke="#7f1d1d" stroke-width="1.5"/>
-      <rect x="37" y="18" width="26" height="4" rx="1" fill="#d97706"/>
-      <circle cx="50" cy="50" r="20" fill="#f8fafc" stroke="#6b7280" stroke-width="2"/>
-      <path d="M18 76 Q50 92 82 76 L78 86 Q50 100 22 86 Z" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2"/>
+    <svg class="rop-crest" viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+      <path d="M40 24 L44 13 L55 18 L66 13 L70 24 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.8"/>
+      <rect x="39" y="24" width="32" height="5" rx="1.5" fill="#d97706" stroke="#78350f" stroke-width="1"/>
+      <circle cx="55" cy="18" r="2.2" fill="#fde68a"/>
+      <path d="M36 31 C16 42, 16 74, 34 86" fill="none" stroke="#64748b" stroke-width="5.5" stroke-dasharray="4.5 2.2"/>
+      <path d="M74 31 C94 42, 94 74, 76 86" fill="none" stroke="#64748b" stroke-width="5.5" stroke-dasharray="4.5 2.2"/>
+      <circle cx="55" cy="57" r="22" fill="#f8fafc" stroke="#475569" stroke-width="2.2"/>
+      <circle cx="55" cy="57" r="17" fill="none" stroke="#94a3b8" stroke-width="1.1"/>
+      <line x1="42" y1="45" x2="68" y2="70" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+      <line x1="68" y1="45" x2="42" y2="70" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+      <path d="M51 44 L59 44 L57 70 L53 70 Z" fill="#64748b" stroke="#1e293b" stroke-width="1"/>
+      <path d="M16 82 Q55 101 94 82 L90 93 Q55 109 20 93 Z" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.5"/>
     </svg>
-    <div>
+
+    <div class="brand-text-wrap">
       <div class="brand-ar">شُرْطَة عُمَان السُّلْطَانِيَّة</div>
       <div class="brand-en">ROYAL OMAN POLICE</div>
     </div>
@@ -247,27 +321,29 @@
       <span>التأشيرة الإلكترونية</span>
     </div>
     <div class="e-circle">e</div>
+    <button type="button" id="topMenuBtn" class="header-menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
   </div>
 </div>
 
-<div class="nav-bar">
-  <div class="nav-links">
-    <svg class="home-icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
-    <span>Know your Visa Type</span>
-    <span>|</span>
-    <span>Track Your Application</span>
-    <span>|</span>
-    <span>Share Your Experience</span>
-    <span>|</span>
-    <span>Contact Us</span>
-    <span>|</span>
-    <span>Frequently Asked Questions</span>
-  </div>
-  <div class="nav-right">
-    <span>Login</span>
-    <span>العربية</span>
-  </div>
+<div class="lang-bar">
+  <button type="button" id="langToggleBtn" class="lang-tab">العربية</button>
 </div>
+
+<nav id="topDrawer" class="top-drawer" aria-label="Main Menu">
+  <a href="#top" class="drawer-home" aria-label="Home">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff">
+      <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+    </svg>
+  </a>
+  <a href="#visa-type" class="drawer-item">Know your Visa Type</a>
+  <a href="#track" class="drawer-item">Track Your Application</a>
+  <a href="#experience" class="drawer-item">Share Your Experience</a>
+  <a href="#contact" class="drawer-item">Contact Us</a>
+  <a href="#faq" class="drawer-item">Frequently Asked Questions</a>
+  <a href="#login" class="drawer-item">Login</a>
+  <a href="#tourist" class="drawer-sub">Tourist</a>
+  <a href="#sponsor" class="drawer-sub">PRO / Sponsor</a>
+</nav>
 
 <div class="card-wrap">
   <div class="visa-card">
@@ -332,7 +408,7 @@
     </svg>
   </div>
   <div class="footer-bar">
-    <button type="button" class="footer-menu-btn" aria-label="Menu">&#9776;</button>
+    <button type="button" id="footerMenuBtn" class="footer-menu-btn" aria-label="Footer Menu" aria-expanded="false">&#9776;</button>
     <div class="footer-links">
       <span>Copyright</span>
       <span>|</span>
@@ -344,6 +420,13 @@
       <span>|</span>
       <span>Terms and Conditions</span>
     </div>
+  </div>
+  <div id="footerDrawer" class="footer-drawer" aria-label="Footer Links">
+    <a href="#copyright">Copyright</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#disclaimer">Disclaimer</a>
+    <a href="#sitemap">Sitemap</a>
+    <a href="#terms">Terms and Conditions</a>
   </div>
 </div>
 
@@ -358,6 +441,17 @@
       nationality: "ETHIOPIA",
       docNo: "E00865960",
       expiryDate: "09-08-2036",
+      occupation: "Company work"
+    },
+    "96435610": {
+      status: "Visa is Active",
+      visaNo: "96435610",
+      givenName: "MUSTEFA",
+      familyName: "SEID",
+      gender: "Male",
+      nationality: "ETHIOPIA",
+      docNo: "E00378458",
+      expiryDate: "26-04-2036",
       occupation: "Company work"
     }
   };
@@ -375,6 +469,28 @@
   document.getElementById("docNo").textContent = rec.docNo;
   document.getElementById("expiryDate").textContent = rec.expiryDate;
   document.getElementById("occupation").textContent = rec.occupation;
+
+  const topMenuBtn = document.getElementById("topMenuBtn");
+  const topDrawer = document.getElementById("topDrawer");
+  topMenuBtn.addEventListener("click", function () {
+    const isOpen = topDrawer.classList.toggle("open");
+    topMenuBtn.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  const footerMenuBtn = document.getElementById("footerMenuBtn");
+  const footerDrawer = document.getElementById("footerDrawer");
+  footerMenuBtn.addEventListener("click", function () {
+    const isOpen = footerDrawer.classList.toggle("open");
+    footerMenuBtn.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  const langToggleBtn = document.getElementById("langToggleBtn");
+  let isArabic = false;
+  langToggleBtn.addEventListener("click", function () {
+    isArabic = !isArabic;
+    langToggleBtn.textContent = isArabic ? "English" : "العربية";
+    document.getElementById("statusText").textContent = isArabic ? "التأشيرة نشطة" : rec.status;
+  });
 </script>
 </body>
 </html>
