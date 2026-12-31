@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oman eVisa - Visa Status</title>
+<title>Oman eVisa - Visa is Active</title>
 <style>
   * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
   html, body {
@@ -186,10 +186,7 @@
     padding: 26px 14px 30px;
     text-align: center;
   }
-  .visa-card.cancelled {
-    border-color: #ef4444;
-  }
-  .status-circle {
+  .check-circle {
     width: 58px;
     height: 58px;
     margin: 0 auto 10px;
@@ -200,30 +197,10 @@
     align-items: center;
     justify-content: center;
   }
-  .status-circle.cancelled {
-    background: #ef4444;
-    border-color: #b91c1c;
-  }
   .status-title {
     font-size: 13.5px;
     font-weight: 700;
     color: #111827;
-    padding-bottom: 8px;
-    margin-bottom: 4px;
-  }
-  .cancelled-meta {
-    display: none;
-    font-size: 9.5px;
-    color: #374151;
-    line-height: 1.4;
-    padding-bottom: 12px;
-    border-bottom: 1px solid #e5e7eb;
-    margin-bottom: 14px;
-  }
-  .cancelled-meta.show {
-    display: block;
-  }
-  .status-title.active-divider {
     padding-bottom: 12px;
     border-bottom: 1px solid #e5e7eb;
     margin-bottom: 14px;
@@ -392,29 +369,25 @@
 <div class="top-spacer"></div>
 
 <div class="card-wrap">
-  <div id="visaCard" class="visa-card">
-    <div id="statusCircle" class="status-circle">
-      <svg id="statusIcon" width="28" height="28" viewBox="0 0 24 24" fill="none">
+  <div class="visa-card">
+    <div class="check-circle">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
         <path d="M5 13L10 18L19 7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </div>
-    <div id="statusText" class="status-title active-divider">Visa is Active</div>
-    <div id="cancelledMeta" class="cancelled-meta">
-      Visa Cancelled Date<br>
-      <span id="cancelledDateVal">31-12-2026</span>
-    </div>
+    <div id="statusText" class="status-title">Visa is Active</div>
 
     <div class="field">
       <div class="lbl">Visa Number</div>
-      <div id="visaNo" class="val">35459711</div>
+      <div id="visaNo" class="val">66247098</div>
     </div>
     <div class="field">
       <div class="lbl">Given Name</div>
-      <div id="givenName" class="val">ADEM ALI</div>
+      <div id="givenName" class="val">TARIKU ASHEBIR</div>
     </div>
     <div class="field">
       <div class="lbl">Family Name</div>
-      <div id="familyName" class="val">SHIFAW</div>
+      <div id="familyName" class="val">YIMAM</div>
     </div>
     <div class="field">
       <div class="lbl">Gender</div>
@@ -426,15 +399,15 @@
     </div>
     <div class="field">
       <div class="lbl">Travel Document Number</div>
-      <div id="docNo" class="val">EQ2658949</div>
+      <div id="docNo" class="val">E00865960</div>
     </div>
     <div class="field">
       <div class="lbl">Travel Document Expiry Date</div>
-      <div id="expiryDate" class="val">09-11-2030</div>
+      <div id="expiryDate" class="val">09-08-2036</div>
     </div>
     <div class="field">
       <div class="lbl">Occupation</div>
-      <div id="occupation" class="val">Supermarket</div>
+      <div id="occupation" class="val">Company work</div>
     </div>
   </div>
 </div>
@@ -483,8 +456,7 @@
 <script>
   const visaRecords = {
     "35459711": {
-      status: "cancelled",
-      cancelledDate: "31-12-2026",
+      status: "Visa is Active",
       visaNo: "35459711",
       givenName: "ADEM ALI",
       familyName: "SHIFAW",
@@ -495,7 +467,7 @@
       occupation: "Supermarket"
     },
     "96435610": {
-      status: "active",
+      status: "Visa is Active",
       visaNo: "96435610",
       givenName: "MUSTEFA",
       familyName: "SEID",
@@ -506,7 +478,7 @@
       occupation: "Company work"
     },
     "56782345": {
-      status: "active",
+      status: "Visa is Active",
       visaNo: "56782345",
       givenName: "ABID SEID",
       familyName: "MUHE",
@@ -517,7 +489,7 @@
       occupation: "Gardening"
     },
     "52897800": {
-      status: "active",
+      status: "Visa is Active",
       visaNo: "52897800",
       givenName: "NURU HUSEN",
       familyName: "YIRGA",
@@ -531,33 +503,9 @@
 
   const params = new URLSearchParams(window.location.search);
   const queryVisa = (params.get("visa") || params.get("qr") || "").trim();
-  const rec = visaRecords[queryVisa] || visaRecords["35459711"];
+  const rec = visaRecords[queryVisa] || visaRecords["66247098"];
 
-  const isCancelled = rec.status === "cancelled";
-  const visaCard = document.getElementById("visaCard");
-  const statusCircle = document.getElementById("statusCircle");
-  const statusIcon = document.getElementById("statusIcon");
-  const statusText = document.getElementById("statusText");
-  const cancelledMeta = document.getElementById("cancelledMeta");
-  const cancelledDateVal = document.getElementById("cancelledDateVal");
-
-  if (isCancelled) {
-    visaCard.classList.add("cancelled");
-    statusCircle.classList.add("cancelled");
-    statusIcon.innerHTML = '<path d="M7 7L17 17M17 7L7 17" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>';
-    statusText.classList.remove("active-divider");
-    statusText.textContent = "Visa is Cancelled";
-    cancelledDateVal.textContent = rec.cancelledDate || "31-12-2026";
-    cancelledMeta.classList.add("show");
-  } else {
-    visaCard.classList.remove("cancelled");
-    statusCircle.classList.remove("cancelled");
-    statusIcon.innerHTML = '<path d="M5 13L10 18L19 7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
-    statusText.classList.add("active-divider");
-    statusText.textContent = "Visa is Active";
-    cancelledMeta.classList.remove("show");
-  }
-
+  document.getElementById("statusText").textContent = rec.status;
   document.getElementById("visaNo").textContent = rec.visaNo;
   document.getElementById("givenName").textContent = rec.givenName;
   document.getElementById("familyName").textContent = rec.familyName;
@@ -586,11 +534,7 @@
   langToggleBtn.addEventListener("click", function () {
     isArabic = !isArabic;
     langToggleBtn.textContent = isArabic ? "English" : "العربية";
-    if (isCancelled) {
-      statusText.textContent = isArabic ? "التأشيرة ملغاة" : "Visa is Cancelled";
-    } else {
-      statusText.textContent = isArabic ? "التأشيرة نشطة" : "Visa is Active";
-    }
+    document.getElementById("statusText").textContent = isArabic ? "التأشيرة نشطة" : rec.status;
   });
 </script>
 </body>
